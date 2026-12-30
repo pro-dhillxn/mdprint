@@ -1,0 +1,17 @@
+[project]
+name = "mdprint"
+version = "0.1.0"
+description = "Print Markdown as paginated, offline PDFs"
+requires-python = ">=3.11"
+dependencies = [
+    "markdown-it-py>=4,<5",
+    "pygments>=2.19,<3",
+    "playwright==1.66.0",
+]
+
+[project.scripts]
+mdprint = "mdprint.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.15"]
+build-backend = "uv_build"
